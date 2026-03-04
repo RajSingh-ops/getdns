@@ -1,0 +1,41 @@
+#header{
+    height: 30vh;
+    background-color: green;
+    color: white;
+    margin: 0px;
+}
+#header h1{
+    color:rgb(31, 31, 176);
+    text-shadow: 1px 1px 2px black;
+    text-align: center;
+}
+#content{
+    height: 20vh;
+    background-color: seagreen;
+    margin: 0px;
+}
+#getdomain{
+    height: 60vh;
+    background-color: lightgreen;
+    margin: 0px;
+}
+table,td,th{
+    border:5px solid black;
+    box-shadow: 2px 2px 5px black;
+    padding: 20px;
+    border-collapse: collapse;
+    padding-bottom: 0px;
+    background-color: wheat;
+}
+td,th{
+    width: 20vw;
+    height: 5vh;
+}
+*{
+    margin:0px;
+}
+#tablediv{
+    height: 40vh;
+    overflow: auto;
+    width: 60vw;
+}
